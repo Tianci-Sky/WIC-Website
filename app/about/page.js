@@ -1,0 +1,86 @@
+import Link from 'next/link';
+import PageIntro from '../../components/PageIntro';
+import SectionHeading from '../../components/SectionHeading';
+
+export const metadata = {
+  title: '關於我們 About Us',
+  description: '認識 Wish Contract（WIC）的創作理念與兩位核心成員。',
+};
+
+const principles = [
+  { number: '01', title: '想像力', text: '不把創意限制在單一媒介，讓遊戲、視覺、音樂與數位體驗彼此連結。' },
+  { number: '02', title: '一致性', text: '讓作品的視覺、內容與互動體驗圍繞清晰的方向發展。' },
+  { number: '03', title: '持續實踐', text: '把想法拆解成可討論、可設計、可逐步完成的工作。' },
+];
+
+export default function AboutPage() {
+  return (
+    <div className="about-page-v04">
+      <PageIntro
+        eyebrow="ABOUT WISH CONTRACT"
+        title={<>關於我們<em>。</em></>}
+        lead="兩位創作者，一份共同的想像。從不同專長出發，一起把想法變成作品與世界。"
+      />
+
+      <section className="about-manifesto section-pad">
+        <div className="container manifesto-grid">
+          <div className="manifesto-mark-v04">
+            <img className="manifesto-logo-v04" src="/logos/wish-contract-secondary-black.png" alt="Wish Contract 黑色輔助標誌" width="900" height="420" />
+            <span>WIC · INDEPENDENT CREATIVE STUDIO</span>
+            <i aria-hidden="true">✦</i>
+          </div>
+          <div className="manifesto-copy-v04">
+            <p className="eyebrow">OUR PHILOSOPHY</p>
+            <h2>每個世界，<br /><em>都始於一個願望。</em></h2>
+            <p className="body-copy">Wish Contract（WIC）是一個由兩位核心成員組成的獨立創作團隊。我們希望結合美術設計與技術開發，創造具有完整視覺、互動與敘事感的作品。</p>
+            <p className="body-copy">我們重視想法，也重視把想法一步一步實現的過程。無論是遊戲、3D 模型、音樂或數位體驗，都是同一份創作理念的不同表達。</p>
+            <div className="manifesto-signature"><span>IMAGINATION, MADE REAL.</span><b>WISH CONTRACT</b></div>
+          </div>
+        </div>
+      </section>
+
+      <section className="team-section section-pad">
+        <div className="container">
+          <SectionHeading eyebrow="THE PEOPLE BEHIND THE IDEAS" title="核心成員" note="兩種專長，彼此補足；重要決定與整體方向由團隊共同推進。" />
+          <div className="team-grid team-grid-v04">
+            <article className="team-card team-lilac">
+              <div className="team-card-topline"><span>CORE MEMBER · A</span><span className="team-card-spark">✧</span></div>
+              <div className="team-monogram">SF<span>✦</span></div>
+              <p className="eyebrow">ART & WORLD DESIGN</p>
+              <h3>Season Frost</h3>
+              <p className="team-role">美術與世界觀設計</p>
+              <p>負責美術設計、視覺畫面、3D 建模、角色設計及世界觀構建，讓作品擁有鮮明而一致的視覺語言。</p>
+              <div className="skill-tags"><span>Visual Design</span><span>3D Modeling</span><span>Worldbuilding</span></div>
+              <div className="team-card-index">01</div>
+            </article>
+            <article className="team-card team-blue">
+              <div className="team-card-topline"><span>CORE MEMBER · B</span><span className="team-card-spark">✧</span></div>
+              <div className="team-monogram">ST<span>✦</span></div>
+              <p className="eyebrow">TECHNOLOGY & DEVELOPMENT</p>
+              <h3>Sky Tianci</h3>
+              <p className="team-role">技術與程式開發</p>
+              <p>負責程式編寫、UI 設計、互動系統及官方網站，把創作構想整理成可運作、可使用的數位體驗。</p>
+              <div className="skill-tags"><span>Programming</span><span>UI Design</span><span>Web Development</span></div>
+              <div className="team-card-index">02</div>
+            </article>
+          </div>
+          <div className="shared-work shared-work-v04"><span>✦</span><div><b>共同創作與協作</b><p>工作室規劃、遊戲設計、音樂創作、編排及整體方向，由兩位成員共同討論與推進。</p></div><small>SHARED CREATIVE DIRECTION</small></div>
+        </div>
+      </section>
+
+      <section className="about-values section-pad">
+        <div className="container values-grid values-grid-v04">
+          <div><p className="eyebrow">WHAT MATTERS TO US</p><h2>保持好奇，<br /><em>持續創造。</em></h2><p className="body-copy">我們希望建立的，不只是一個展示作品的地方，也是一個能讓不同創作形式持續生長的空間。</p><Link className="text-link" href="/creative/">探索創作領域 <span>→</span></Link></div>
+          <div className="values-list">{principles.map((item) => <div className="value-item-v04" key={item.number}><span>{item.number}</span><div><b>{item.title}</b><p>{item.text}</p></div></div>)}</div>
+        </div>
+      </section>
+
+      <section className="about-collaboration-v04">
+        <div className="container about-collaboration-inner">
+          <div><p className="eyebrow">TWO MINDS · ONE CREATIVE VISION</p><h2>不同專長，<br /><em>共同完成想像。</em></h2></div>
+          <div className="collaboration-orbit" aria-label="Season Frost 與 Sky Tianci 共同協作"><span>SEASON FROST</span><b>✦</b><span>SKY TIANCI</span><i>WIC</i></div>
+        </div>
+      </section>
+    </div>
+  );
+}
