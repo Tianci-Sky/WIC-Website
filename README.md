@@ -1,6 +1,6 @@
 # Wish Contract Official Website
 
-**Version:** 0.4.0  
+**Version:** 0.4.1  
 **Brand:** Wish Contract (WIC)  
 **Contact:** wishcontract.team@gmail.com
 
@@ -74,19 +74,9 @@ The character route (`/games/glitch-purple/characters/`) is reserved as a previe
 
 Shared work includes studio planning, game design, music creation and overall creative direction.
 
-## Version 0.4.0 updates
+## Version 0.4.1 updates
 
-- Reworked About Us with a clearer studio manifesto, team profiles and shared-work section.
-- Rebuilt Games as a project index with a visual Glitch Purple feature and three experience pillars.
-- Expanded the Glitch Purple overview with a stronger dark fantasy presentation and more structured project information.
-- Added a World & Lore page based only on the confirmed high-level concept. Specific setting details are deliberately withheld until approved by the team.
-- Rebuilt Creative as a five-discipline overview with responsive cards. These describe creative fields, not a claim that every portfolio asset is already published.
-- Redesigned News & Updates with a featured latest entry, archive list and improved article pages.
-- Refined Contact with clear enquiry categories and the official team email.
-- Added a genuine 2026.11.28 brand identity update article.
-- Kept a reserved character preview route outside the sitemap and main navigation. The character showcase is deferred to a later release, as requested; no character descriptions or visuals are added in v0.4.
-- Improved mobile layouts for the updated inner pages.
-
+- Updated the latest news.
 ## Content notes
 
 Game and worldbuilding pages present the confirmed concept direction only: multiplayer open-world exploration, combat/abilities and daily-life experiences. Specific lore, places, factions, characters and detailed systems should be added only after the team confirms those materials.
