@@ -75,4 +75,14 @@
 <changefreq>yearly</changefreq>
 <priority>0.5</priority>
 </url>
+<url>
+<loc>https://wishcontract.dpdns.org/news/phase0-development-planning/</loc>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://wishcontract.dpdns.org/news/website-v05-game-pages/</loc>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
 </urlset>
