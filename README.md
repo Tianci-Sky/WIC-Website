@@ -4,7 +4,7 @@
 **Brand:** Wish Contract (WIC)  
 **Contact:** wishcontract.team@gmail.com
 
-A multi-page website for Wish Contract, built with Next.js App Router and prepared for static export to Cloudflare Pages.
+A multi-page website for Wish Contract, built with Next.js App Router and deployed as a static export to the Cloudflare Worker `test-ai-2`.
 
 ## Requirements
 
@@ -61,11 +61,14 @@ npx wrangler deploy
 - `/news/studio-foundation/` — Studio foundation note
 - `/news/website-created/` — Website creation note
 - `/news/brand-identity-update/` — Brand identity update
+- `/news/phase0-development-planning/` — Phase 0 planning & toolchain note
+- `/news/website-v05-game-pages/` — Website v0.5 update
+- `/news/consistency-audit-v05/` — Docs & website consistency audit
 - `/contact/` — Contact
 - `/sitemap.xml` — Sitemap
 - `/robots.txt` — Crawler rules
 
-The character route (`/games/glitch-purple/characters/`) is a reserved preview page. The team has completed character designs; the actual character showcase and approved content will be added in a later release. No character names, backstories, or visual details are invented in v0.5.
+The character route (`/games/glitch-purple/characters/`) is a reserved preview page, listed in the sitemap and the Glitch Purple sub-navigation. Character content is still being organized; the showcase and approved content will be added in a later release. No character names, backstories, or visual details are invented in v0.5.
 
 ## Brand identity
 
@@ -93,12 +96,12 @@ Shared work includes studio planning, game design, music creation and overall cr
 - Redesigned News & Updates with a featured latest entry, archive list and improved article pages.
 - Refined Contact with clear enquiry categories and the official team email.
 - Added a genuine 2026.11.28 brand identity update article.
-- Kept a reserved character preview route outside the sitemap and main navigation. The character showcase is deferred to a later release, as requested; no character descriptions or visuals are added in v0.4.
+- Kept a reserved character preview route, deferred to a later release; no character descriptions or visuals are added in v0.4. (In v0.5 this route is listed in the sitemap and the Glitch Purple sub-navigation, but not in the global header/footer.)
 - Improved mobile layouts for the updated inner pages.
 
 ## Content notes
 
-Game and worldbuilding pages present the confirmed design direction: wish contract, three-line combat (basic attacks / weapons / abilities), the pain system with painkillers, academy courses, Codex and multiplayer. Ability content (e.g. wind / earth / light / dark) and Boss content are explicitly marked as still in development. Specific lore, places, factions and characters are withheld until the team confirms those materials.
+Game and worldbuilding pages present the confirmed design direction: wish contract, three-line combat (basic attacks / weapons / abilities), the pain system with painkillers, academy courses, Codex and multiplayer. The launch ability set is water / fire / lightning; wind / earth / light / dark are planned for later updates. Ability and Boss content are explicitly marked as still in development. Specific lore, places, factions and characters are withheld until the team confirms those materials.
 
 News entries are maintained in `app/news/data.js`.
 
@@ -106,10 +109,10 @@ News entries are maintained in `app/news/data.js`.
 
 - Upgraded the Glitch Purple overview from a concept page to a development-stage page: added a game one-liner, four core features, hero CTAs and links to the new subpages.
 - Added a sticky game sub-navigation (`components/GameSubNav.js`) shared by all Glitch Purple pages.
-- Added `/games/glitch-purple/features/` — six core features plus detailed sections on three-line combat, the wish contract, the pain & painkiller system, and the six academy courses. Based on the finalized design docs in `glitch-purple/docs/`.
+- Added `/games/glitch-purple/features/` — six core features plus detailed sections on three-line combat, the wish contract, the pain & painkiller system, and the six academy courses. Based on the finalized design docs in the separate `glitch-purple/docs/` planning repository.
 - Added `/games/glitch-purple/roadmap/` — public M0–M10 milestones with status badges and the vertical-slice goal (no promised calendar dates).
 - Added `/games/glitch-purple/faq/` — nine answers on price, platforms, languages, release, trading, wishes, pain and campus PvP.
 - Expanded the World & Lore page with the confirmed three-chapter lore skeleton (magic essence / academy history / academy symbol) and Codex notice.
 - Updated the Games index and sitemap to reflect the new development-stage content and routes.
 - Extracted all new styling into `app/gp-v05.css` (linked from `app/layout.js`) so v0.4 styles stay untouched.
-- Note: the live site at wishcontract.dpdns.org was not deployed in this session — publish the `out/` folder through the existing Cloudflare Pages/CDN setup when ready.
+- v0.5 was deployed to the live site at wishcontract.dpdns.org via `npx wrangler deploy` (Worker `test-ai-2`).

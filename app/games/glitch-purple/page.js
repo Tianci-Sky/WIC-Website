@@ -73,7 +73,7 @@ export default function GlitchPurplePage() {
       </section>
 
       <section className="gp-characters-teaser">
-        <div className="container gp-characters-inner"><div><p className="eyebrow">CHARACTERS · UPCOMING</p><h2>角色篇章，<em>稍後登場。</em></h2><p>角色美術完成後才會正式公開角色介紹。本階段先保留專頁位置，不提前公開尚未整合的資料。</p><Link className="text-link" href="/games/glitch-purple/characters/">前往角色專頁 <span>→</span></Link></div><div className="characters-teaser-mark-v04"><span>✧</span><b>COMING<br/>IN A FUTURE UPDATE</b><i>WIC · GP</i></div></div>
+        <div className="container gp-characters-inner"><div><p className="eyebrow">CHARACTERS · UPCOMING</p><h2>角色篇章，<em>稍後登場。</em></h2><p>角色內容仍在整理中，完成後才會正式公開角色介紹。本階段先保留專頁位置，不提前公開尚未定案的資料。</p><Link className="text-link" href="/games/glitch-purple/characters/">前往角色專頁 <span>→</span></Link></div><div className="characters-teaser-mark-v04"><span>✧</span><b>COMING<br/>IN A FUTURE UPDATE</b><i>WIC · GP</i></div></div>
       </section>
 
       <section className="section-pad glitch-bottom glitch-bottom-v04"><div className="container"><p className="eyebrow">DISCOVER THE PROJECT</p><h2>世界仍在構建，故事尚未結束。</h2><p>想深入了解玩法？從遊戲特色、開發藍圖到常見問題，一次看懂《Glitch Purple》。</p><div className="glitch-links"><Link href="/games/glitch-purple/features/">遊戲特色 →</Link><Link href="/games/glitch-purple/roadmap/">開發藍圖 →</Link><Link href="/games/glitch-purple/faq/">常見問題 →</Link><Link href="/games/">← 返回遊戲作品</Link></div></div></section>

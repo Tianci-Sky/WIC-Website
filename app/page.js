@@ -81,12 +81,12 @@ export default function HomePage() {
             <div className="project-info">
               <p className="eyebrow">GAME PROJECT · 01</p>
               <h3>Glitch<br /><em>Purple</em></h3>
-              <p>一個以開放世界探索為起點的原創遊戲企劃。冒險、戰鬥與日常，將在同一個世界裡交會。</p>
-              <div className="project-chips"><span>OPEN-WORLD</span><span>FANTASY</span><span>MULTIPLAYER CONCEPT</span></div>
+              <p>一款開發中的多人魔法學院開放世界動作 RPG。以許願契約取得異能，冒險、戰鬥與日常在同一個世界裡交會。</p>
+              <div className="project-chips"><span>OPEN-WORLD</span><span>FANTASY ACADEMY</span><span>IN DEVELOPMENT</span></div>
               <Link className="button button-dark" href="/games/glitch-purple/">進入作品專頁 <span>↗</span></Link>
             </div>
           </div>
-          <div className="project-under-note"><span>01 / CURRENTLY IN DEVELOPMENT PLANNING</span><Link href="/games/">探索所有作品 <span>→</span></Link></div>
+          <div className="project-under-note"><span>01 / IN DEVELOPMENT · ROBLOX PC / MOBILE</span><Link href="/games/">探索所有作品 <span>→</span></Link></div>
         </div>
       </section>
 

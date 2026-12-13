@@ -76,7 +76,7 @@ export default function FeaturesPage() {
               <article key={number} className="gp-combat-card"><span className="gp-combat-number">{number}</span><p className="gp-combat-en">{en}</p><h3>{title}</h3><p className="gp-combat-text">{text}</p></article>
             ))}
           </div>
-          <div className="gp-note"><span>✧</span><p>異能的具體內容（風、地、光、暗等）仍在開發中；現階段先公開技能框架。</p></div>
+          <div className="gp-note"><span>✧</span><p>首發異能以水、火、雷為主；具體技能內容仍在開發中，現階段先公開框架。風、地、光、暗等為後續更新內容。</p></div>
         </div>
       </section>
 
