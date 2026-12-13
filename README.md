@@ -30,15 +30,20 @@ npm run build
 
 The static website is generated in the `out/` folder.
 
-## Cloudflare Pages
+## Cloudflare deployment
 
-For the static export, configure the Cloudflare Pages project with:
+The live site at `wishcontract.dpdns.org` is served by the Cloudflare Worker **test-ai-2** (an assets-only Worker, no JS script) with a custom domain on the `wishcontract.dpdns.org` zone. Deployment uses Wrangler and the committed `wrangler.jsonc`:
 
-- Framework preset: **Next.js (Static HTML Export)**
-- Build command: `npx next build`
-- Build output directory: `out`
+```powershell
+npm install
+npm run build
+$env:CLOUDFLARE_API_TOKEN="<token with Workers Scripts:Edit>"
+npx wrangler deploy
+```
 
-Connect the project to a Git repository and use the production branch (normally `main`). Confirm the existing Cloudflare setup before changing DNS or replacing the current live site.
+`wrangler.jsonc` points at `./out` with `not_found_handling: "404-page"`. The `test-ai-2` Worker already carries the `wishcontract.dpdns.org` custom domain, so a plain `wrangler deploy` updates the live site in place — no DNS change needed.
+
+(Alternative, not currently in use: Cloudflare Pages with framework preset **Next.js (Static HTML Export)**, build command `npx next build`, output directory `out`.)
 
 ## Main routes
 
