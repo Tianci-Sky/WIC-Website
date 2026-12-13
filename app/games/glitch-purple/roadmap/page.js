@@ -7,7 +7,7 @@ export const metadata = {
 
 const milestones = [
   ['M0', '文件與骨架', 'Phase 0 規格、決策記錄、網站稽核與美術 bible（已完成）', 'done'],
-  ['M1', '移動與輸入', '可移動、鏡頭、輸入、載入畫面；PC／手機都能走', 'planned'],
+  ['M1', '移動與輸入', '可移動、鏡頭、輸入、載入畫面；PC／手機都能走（Phase 1 起實作，尚未開始）', 'notstarted'],
   ['M2', '校園 blockout', '30 秒從大門到學院大樓', 'planned'],
   ['M3', '普攻與武器', '2 普攻＋武器＋假人；戰鬥手感 ≥7/10', 'planned'],
   ['M4', '異能框架', '異能 4 技能框架；技能與普攻分離、冷卻正確', 'planned'],
@@ -19,7 +19,7 @@ const milestones = [
   ['M10', '1.0 上線', '正式發布', 'planned'],
 ];
 
-const statusLabel = { done: '已完成', active: '進行中', planned: '計畫中' };
+const statusLabel = { done: '已完成', active: '進行中', planned: '計畫中', notstarted: '尚未開始' };
 
 export default function RoadmapPage() {
   return (

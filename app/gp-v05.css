@@ -134,6 +134,8 @@
 .gp-status-done .gp-roadmap-status{background:#e7f3ea;color:#4a7d5b}
 .gp-status-active .gp-roadmap-status{background:#efe9fc;color:#7a63b4}
 .gp-status-planned .gp-roadmap-status{background:#edecf2;color:#938ca4}
+.gp-status-notstarted .gp-roadmap-status{background:#f6eaea;color:#a46b6b}
+.gp-status-notstarted .gp-roadmap-code{color:#b9a7c9}
 
 /* ---- Responsive ---- */
 @media(max-width:900px){
