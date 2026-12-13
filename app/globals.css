@@ -297,6 +297,18 @@
 .value-item-v04>span{font:500 12px var(--display);color:#9e8acb;padding-top:3px}
 .value-item-v04 b{font-size:14px;color:#37324d}
 .value-item-v04 p{font-size:11px;color:#858096;line-height:1.9;margin:6px 0 0}
+/* About · Roman pixel milestone */
+.about-milestone{background:#faf8ff}
+.milestone-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.milestone-cert-frame{position:relative;margin:0;padding:26px;background:#fff;border:1px solid #e9e4f0;border-radius:4px;box-shadow:0 30px 80px #4e417a1a,0 4px 16px #4e417a0d;transform:rotate(-1.2deg);transition:transform .5s ease,box-shadow .5s ease}
+.milestone-cert-frame:hover{transform:rotate(0deg);box-shadow:0 38px 95px #4e417a26,0 6px 20px #4e417a14}
+.milestone-cert-frame img{display:block;width:100%;height:auto;border-radius:2px}
+.milestone-cert-frame:after{content:"";position:absolute;inset:8px;border:1px solid #e4dcf3;border-radius:3px;pointer-events:none}
+.milestone-copy .eyebrow{margin:0 0 16px}
+.milestone-copy h2{font:500 clamp(31px,4vw,46px)/1.18 var(--display);letter-spacing:-.06em;margin:0 0 22px;color:#2e2947}
+.milestone-copy h2 em{font:italic 400 1em var(--serif);color:#8f7bc9}
+.milestone-copy .body-copy{margin:0 0 18px}
+.milestone-copy .text-link{margin-top:8px}
 .about-collaboration-v04{background:linear-gradient(112deg,#eee9fc,#e8f1fc);padding:75px 0;overflow:hidden}
 .about-collaboration-inner{display:grid;grid-template-columns:1fr .9fr;gap:80px;align-items:center}
 .about-collaboration-inner h2{font:500 clamp(31px,4vw,47px)/1.2 var(--display);letter-spacing:-.06em;margin:0;color:#2e2947}
@@ -523,6 +535,9 @@
 .news-detail-container-v04{max-width:900px}
 .news-detail-body-v04{max-width:740px;padding:50px 0 40px}
 .news-detail-body-v04 p{font-size:14px;line-height:2.3;color:#6e6982;margin:0 0 25px}
+.news-detail-figure{margin:30px 0 6px;padding:18px;background:#fff;border:1px solid #e9e4f0;border-radius:4px;box-shadow:0 20px 60px #4e417a14}
+.news-detail-figure img{display:block;width:100%;height:auto;border-radius:2px}
+.news-detail-figure figcaption{margin-top:14px;text-align:center;font:700 7px var(--display);letter-spacing:.18em;color:#9d93b4}
 .news-article-end-v04{display:flex;align-items:center;gap:12px;border-bottom:1px solid #e8e3f0;padding-bottom:28px;color:#a08bd0}
 .news-article-end-v04 span{font-size:20px}
 .news-article-end-v04 p{font:700 7px var(--display);letter-spacing:.2em;margin:0;color:#a49bb8}
@@ -551,6 +566,7 @@
 .contact-bottom-v04 .text-link{margin-top:12px}
 
 @media(max-width:900px){
+ .milestone-grid{grid-template-columns:1fr;gap:40px}
  .about-collaboration-inner,.games-bottom-inner-v04,.world-preview-grid-v04,.world-page-intro-grid-v04,.creative-collab-grid-v04,.news-archive-grid-v04{gap:50px}
  .game-feature-copy-v04{padding:46px 36px}
  .creative-card-v04{grid-template-columns:120px 1fr}
@@ -558,6 +574,9 @@
  .news-feature-copy-v04{padding:35px 34px}
 }
 @media(max-width:640px){
+ .milestone-cert-frame{padding:14px;transform:none}
+ .milestone-cert-frame:hover{transform:none}
+ .news-detail-figure{padding:10px}
  .manifesto-mark-v04{width:230px}
  .manifesto-mark-v04>span{font-size:6px;bottom:28px}
  .manifesto-mark-v04>i{top:23px;right:39px}

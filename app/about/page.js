@@ -39,6 +39,21 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section className="about-milestone section-pad">
+        <div className="container milestone-grid">
+          <figure className="milestone-cert-frame">
+            <img src="/certificates/roman-pixel-certificate.webp" alt="NASA 南希·格雷斯·羅曼太空望遠鏡像素認領證書，Wish Contract 認領編號 01501058" loading="lazy" />
+          </figure>
+          <div className="milestone-copy">
+            <p className="eyebrow">A LITTLE PIECE OF THE UNIVERSE</p>
+            <h2>來自太空的<em>一個像素。</em></h2>
+            <p className="body-copy">Wish Contract 正式認領了 NASA 南希·格雷斯·羅曼太空望遠鏡首批影像中的一顆像素——編號 01501058。它很小，卻承載著一整幅更大的圖景：一束由 NASA 捕捉的光，如今交到我們手上。</p>
+            <p className="body-copy">無論落在畫面的哪個位置，它都讓整幅圖像更加完整，也提醒我們：再小的想像，都是宇宙的一部分。</p>
+            <Link className="text-link" href="/news/roman-space-telescope-pixel/">閱讀這則消息 <span>→</span></Link>
+          </div>
+        </div>
+      </section>
+
       <section className="team-section section-pad">
         <div className="container">
           <SectionHeading eyebrow="THE PEOPLE BEHIND THE IDEAS" title="核心成員" note="兩種專長，彼此補足；重要決定與整體方向由團隊共同推進。" />

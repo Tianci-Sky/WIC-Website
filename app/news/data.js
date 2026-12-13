@@ -78,4 +78,21 @@ export const newsItems = [
       '首頁商標周圍多了溫柔的光暈與光暈呼吸，星球主視覺補上更可信的高光與光環；《Glitch Purple》與各子頁面的深色 hero 則加入若隱若現的光束與天際光感。整體追求華麗但不張揚，讓既有的編輯式排版與視覺層次保持清晰。',
     ],
   },
+  {
+    slug: 'roman-space-telescope-pixel',
+    date: '2026.12.14',
+    category: 'STUDIO NOTE',
+    title: '我們從太空收到了一個像素',
+    summary: 'Wish Contract 正式認領 NASA 南希·格雷斯·羅曼太空望遠鏡首批影像中的一個像素——編號 01501058。',
+    paragraphs: [
+      '在 NASA 與羅曼太空望遠鏡（Nancy Grace Roman Space Telescope）的「認領一個像素」活動中，Wish Contract 認領了首批影像裡的一顆像素，最新穎的編號是 01501058。證書上寫著：Wish Contract has officially adopted one pixel from Space Telescope’s first images。',
+      '它很小，卻承載著更大的圖景——一束由 NASA 捕捉的光，如今交到我們手上。無論落在畫面的哪個位置，它都讓整幅圖像更加完整，也提醒我們：再小的想像，都是宇宙的一部分。',
+      '這份紫色的小證明，正好和 Wish Contract 的品牌色不謀而合。我們把它收藏在關於我們頁面，作為工作室旅程裡一個有趣的小里程碑。',
+    ],
+    image: {
+      src: '/certificates/roman-pixel-certificate.webp',
+      alt: 'NASA 南希·格雷斯·羅曼太空望遠鏡像素認領證書，Wish Contract 認領編號 01501058',
+      caption: 'ROMAN SPACE TELESCOPE · ADOPT A PIXEL · ID 01501058',
+    },
+  },
 ];
