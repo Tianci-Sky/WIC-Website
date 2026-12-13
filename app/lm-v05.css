@@ -1,0 +1,157 @@
+/* =============================================================
+   WIC — Atmospheric light & shadow layer (v0.5)
+   Extends the existing lavender/blue editorial language with
+   restrained, volumetric light: soft glows, thin light shafts,
+   a faint aurora veil and gentle specular sweeps. Decorative
+   only — everything sits behind content and is non-interactive.
+   ============================================================= */
+
+/* ---------- Reusable decorative lighting primitives ---------- */
+.wic-ray,.wic-aura,.wic-aurora,.wic-shimmer,.wic-specular{
+  position:absolute;
+  pointer-events:none;
+  z-index:0;
+}
+
+/* Soft volumetric cone of light, feathered at both ends */
+.wic-ray{
+  top:-18%;
+  width:20%;
+  height:150%;
+  background:linear-gradient(to bottom,rgba(255,255,255,.5),rgba(233,222,255,.16) 38%,rgba(255,255,255,0) 78%);
+  filter:blur(26px);
+  opacity:.55;
+  transform-origin:top center;
+  animation:ray-breathe 12s ease-in-out infinite;
+}
+.wic-ray-a{left:12%;transform:rotate(14deg)}
+.wic-ray-b{left:46%;width:13%;opacity:.4;animation-delay:-5s;transform:rotate(-11deg)}
+.wic-ray-c{left:76%;opacity:.3;animation-delay:-8s;transform:rotate(8deg)}
+
+/* Broad, diffused bloom pools */
+.wic-aura{
+  width:460px;height:460px;border-radius:50%;
+  background:radial-gradient(circle,rgba(206,186,255,.4),rgba(196,214,255,.16) 45%,rgba(255,255,255,0) 71%);
+  filter:blur(20px);
+  opacity:.7;
+  animation:aura-breathe 9s ease-in-out infinite;
+}
+.wic-aura-a{top:-150px;left:-120px}
+.wic-aura-b{bottom:-190px;right:-110px;animation-delay:-4s;background:radial-gradient(circle,rgba(180,208,255,.36),rgba(214,196,255,.13) 45%,transparent 71%)}
+
+/* Very faint diagonal aurora veil */
+.wic-aurora{
+  inset:-40% -20% auto -20%;height:150%;
+  background:linear-gradient(112deg,transparent 34%,rgba(184,166,240,.1) 46%,rgba(160,196,240,.13) 52%,rgba(224,205,255,.08) 58%,transparent 70%);
+  filter:blur(34px);
+  opacity:.75;
+  animation:aurora-drift 22s ease-in-out infinite alternate;
+}
+
+/* Slow specular sweep across large art surfaces */
+.wic-specular{
+  inset:0;
+  background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.18) 49%,transparent 60%);
+  transform:translateX(-70%);
+  animation:specular-sweep 13s ease-in-out infinite;
+}
+
+/* ---------- 1. Home hero: light through the logo ---------- */
+.home-hero{isolation:isolate}
+.home-hero .wic-aurora{z-index:0}
+.hero-layout,.home-hero .hero-side-note,.home-hero .hero-scroll-cue{position:relative;z-index:2}
+.hero-visual{isolation:isolate}
+.hero-visual .wic-aura{width:100%;height:auto;aspect-ratio:1;left:50%;top:50%;transform:translate(-50%,-50%);z-index:-3;opacity:.85}
+.hero-visual .wic-aura-b{width:78%;animation-delay:-5s;opacity:.55}
+.hero-visual .wic-ray{z-index:-2;top:-40%;height:220%;width:28%;left:36%;filter:blur(30px);opacity:.45;transform:rotate(12deg)}
+.hero-visual .wic-ray-b{left:60%;width:16%;opacity:.3;transform:rotate(-13deg);animation-delay:-6s}
+.hero-visual .wic-specular{z-index:3;opacity:.5}
+.hero-logo-wrap img{filter:drop-shadow(0 18px 34px rgba(115,91,177,.15)) drop-shadow(0 0 26px rgba(203,182,255,.22))}
+
+/* ---------- 2. Home intro emblem: inner glow + light rim ---------- */
+.intro-emblem-card{isolation:isolate}
+.intro-emblem-card .wic-aura{width:80%;height:80%;left:10%;top:8%;filter:blur(24px);opacity:.6}
+
+/* ---------- 3. Featured project: light on the planet ---------- */
+.project-art{isolation:isolate}
+.project-art .wic-ray{z-index:0;top:-10%;height:130%;filter:blur(24px)}
+.project-art .wic-specular{z-index:5;opacity:.6}
+.project-planet{
+  box-shadow:0 0 90px #c5a9ff9c,0 0 130px rgba(160,190,255,.28),inset -30px -23px 42px #241f4b77;
+}
+.project-art-index{text-shadow:0 0 18px rgba(220,205,255,.5)}
+
+/* ---------- 4. Section headers: a quiet glint on the ✦ ---------- */
+.eyebrow-star,.gp-section-title span,.gp-hero-actions .text-link span{
+  text-shadow:0 0 14px rgba(160,134,225,.35);
+}
+
+/* ---------- 5. Glitch Purple dark heroes: shafts + horizon glow ---------- */
+.glitch-hero,.glitch-hero-v04,.gp-subpage-hero{isolation:isolate}
+.glitch-hero .wic-ray-a,.glitch-hero-v04 .wic-ray-a,
+.gp-subpage-hero .wic-ray-a{left:18%;opacity:.28;filter:blur(34px)}
+.glitch-hero .wic-ray-b,.glitch-hero-v04 .wic-ray-b,
+.gp-subpage-hero .wic-ray-b{left:68%;opacity:.2;filter:blur(34px)}
+.glitch-hero-glow{filter:blur(120px);opacity:.42;animation:aura-breathe 8s ease-in-out infinite}
+.glitch-hero-planet,.gp-art-moon,.world-preview-globe-v04{
+  box-shadow:0 0 110px #ae95ed4d,0 0 150px rgba(150,185,255,.18),inset -30px -28px 45px #17152b99;
+}
+.glitch-hero-planet,.gp-art-moon,.project-planet,.world-preview-globe-v04{
+  position:absolute;
+}
+.glitch-hero-planet:after,.gp-art-moon:after,.world-preview-globe-v04:after{
+  content:"";position:absolute;left:18%;top:14%;width:30%;height:20%;
+  border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,255,.38),transparent 70%);
+  filter:blur(7px);pointer-events:none;
+}
+
+/* ---------- 6. General dark section floor-glow ---------- */
+.gp-section-dark,.glitch-pillars,.glitch-pillars-v04,.glitch-overview,.glitch-bottom,.home-cta,.site-footer{
+  position:relative;overflow:hidden;isolation:isolate;
+}
+.gp-section-dark .wic-aura,.glitch-pillars .wic-aura,.glitch-pillars-v04 .wic-aura,
+.home-cta .wic-aura,.site-footer .wic-aura{
+  width:380px;height:380px;opacity:.35;filter:blur(28px);
+}
+.gp-section-dark .container,.glitch-pillars .container,.glitch-pillars-v04 .container,
+.home-cta .cta-inner,.site-footer .footer-inner{position:relative;z-index:2}
+
+/* ---------- 7. Cards: restrained rim-light on hover ---------- */
+.gp-tile,.team-card,.creative-card-v04,.news-feature-card-v04,.gp-pain-card,.contact-card-v04{
+  position:relative;overflow:hidden;
+}
+.gp-tile:after,.team-card:after,.creative-card-v04:after,.news-feature-card-v04:after,.contact-card-v04:after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:0;
+  background:linear-gradient(125deg,rgba(255,255,255,.5),rgba(196,175,255,.14) 30%,transparent 55%);
+  transition:opacity .5s ease;
+}
+.gp-tile:hover:after,.team-card:hover:after,.creative-card-v04:hover:after,
+.news-feature-card-v04:hover:after,.contact-card-v04:hover:after{opacity:.6}
+
+/* ---------- 8. Global keyframes ---------- */
+@keyframes ray-breathe{
+  0%,100%{opacity:.4;transform:rotate(12deg) scaleY(1)}
+  50%{opacity:.68;transform:rotate(12deg) scaleY(1.06)}
+}
+@keyframes aura-breathe{
+  0%,100%{opacity:.55;transform:scale(.94)}
+  50%{opacity:.85;transform:scale(1.07)}
+}
+@keyframes aurora-drift{
+  from{transform:translate3d(-3%,0,0) rotate(-1deg);opacity:.55}
+  to{transform:translate3d(4%,-2%,0) rotate(1deg);opacity:.85}
+}
+@keyframes specular-sweep{
+  0%,62%{transform:translateX(-70%)}
+  82%,100%{transform:translateX(70%)}
+}
+
+/* ---------- 9. Motion & layering safety ---------- */
+@media(prefers-reduced-motion:reduce){
+  .wic-ray,.wic-aura,.wic-aurora,.wic-shimmer,.wic-specular,
+  .hero-visual-glow,.glitch-hero-glow{animation:none!important}
+}
+@media(max-width:760px){
+  .wic-ray{filter:blur(30px);opacity:.4}
+  .wic-aura{width:300px;height:300px}
+}

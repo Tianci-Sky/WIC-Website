@@ -22,6 +22,7 @@ export default function GlitchPurplePage() {
   return (
     <div className="glitch-page glitch-page-v04 dark-stars">
       <section className="glitch-hero glitch-hero-v04">
+        <div className="wic-ray wic-ray-a" aria-hidden="true"/><div className="wic-ray wic-ray-b" aria-hidden="true"/>
         <div className="glitch-hero-glow"/><div className="glitch-hero-planet"/><div className="glitch-hero-ring"/>
         <div className="container glitch-hero-content">
           <p className="eyebrow"><span className="eyebrow-star">✦</span> WISH CONTRACT PRESENTS · ORIGINAL IP</p>

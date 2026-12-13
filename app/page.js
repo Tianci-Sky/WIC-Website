@@ -14,6 +14,7 @@ export default function HomePage() {
   return (
     <>
       <section className="home-hero light-stars">
+        <div className="wic-aurora" aria-hidden="true" />
         <div className="hero-orbit orbit-one" aria-hidden="true" />
         <div className="hero-orbit orbit-two" aria-hidden="true" />
         <div className="container hero-layout">
@@ -29,6 +30,11 @@ export default function HomePage() {
           </div>
 
           <div className="hero-visual" aria-label="Wish Contract 月亮與雲朵品牌標誌">
+            <div className="wic-aura wic-aura-a" aria-hidden="true" />
+            <div className="wic-aura wic-aura-b" aria-hidden="true" />
+            <div className="wic-ray wic-ray-a" aria-hidden="true" />
+            <div className="wic-ray wic-ray-b" aria-hidden="true" />
+            <div className="wic-specular" aria-hidden="true" />
             <div className="hero-visual-orbit hero-visual-orbit-a" aria-hidden="true" />
             <div className="hero-visual-orbit hero-visual-orbit-b" aria-hidden="true" />
             <div className="hero-visual-glow" aria-hidden="true" />
@@ -48,6 +54,7 @@ export default function HomePage() {
       <section className="home-introduction section-pad" id="studio-story">
         <div className="container intro-grid">
           <div className="intro-emblem-card" aria-label="WIC Wish Contract">
+            <div className="wic-aura wic-aura-a" aria-hidden="true" />
             <div className="intro-emblem-orbit" aria-hidden="true" />
             <div className="intro-symbol">WIC<span>✦</span></div>
             <p>IMAGINATION, MADE REAL.</p>
@@ -72,6 +79,8 @@ export default function HomePage() {
           <SectionHeading eyebrow="FEATURED PROJECT" title="一個正在展開的世界" note="從探索、角色到世界規則，讓故事逐步成形。" />
           <div className="project-showcase">
             <div className="project-art" aria-label="紫藍色星空主視覺裝飾">
+              <div className="wic-ray wic-ray-a" aria-hidden="true" />
+              <div className="wic-specular" aria-hidden="true" />
               <div className="project-planet" />
               <div className="project-rings" />
               <span className="project-star star-a">✦</span><span className="project-star star-b">✧</span><span className="project-star star-c">✦</span>

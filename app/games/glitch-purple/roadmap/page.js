@@ -25,6 +25,7 @@ export default function RoadmapPage() {
   return (
     <div className="gp-subpage">
       <section className="gp-subpage-hero">
+        <div className="wic-ray wic-ray-a" aria-hidden="true"/><div className="wic-ray wic-ray-b" aria-hidden="true"/>
         <div className="container gp-subpage-hero-inner">
           <Link className="back-link" href="/games/glitch-purple/">← 返回 Glitch Purple</Link>
           <p className="eyebrow"><span className="eyebrow-star">✦</span> GLITCH PURPLE · ROADMAP</p>

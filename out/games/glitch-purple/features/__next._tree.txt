@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/3jiw5ro3mnl2t.css","style"]
+:HL["/_next/static/chunks/2uzhgusgj19ag.css","style"]
 :HL["/logos/wish-contract-primary.png","image",{"fetchPriority":"high"}]
 :HL["/logos/wish-contract-secondary-white.png","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"features","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"glitch-purple","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"games","h":96,"c":"$Q2"}]]
-0:{"b":"qlrxPWCu3n-s0t_NRPmh7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"moNwJRDQqXFXPyVCuKJFv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
