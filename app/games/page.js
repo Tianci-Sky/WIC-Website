@@ -22,7 +22,7 @@ export default function GamesPage() {
         <div className="container games-index-stats-v04">
           <div><b>01</b><span>ORIGINAL GAME PROJECT</span></div>
           <div><b>03</b><span>CORE EXPERIENCE PILLARS</span></div>
-          <div><b>WIP</b><span>CONCEPT & WORLD BUILDING</span></div>
+          <div><b>WIP</b><span>IN DEVELOPMENT</span></div>
         </div>
       </section>
 
@@ -40,10 +40,10 @@ export default function GamesPage() {
             <div className="game-feature-copy game-feature-copy-v04">
               <p className="eyebrow">ORIGINAL GAME PROJECT · 01</p>
               <h2>Glitch<br/><em>Purple</em></h2>
-              <p>以多人開放世界探索為核心方向，融合冒險、戰鬥與日常生活體驗。讓玩家在同一個世界裡探索、相遇，並留下自己的故事。</p>
-              <div className="project-meta project-meta-v04"><span>OPEN-WORLD EXPLORATION</span><span>FANTASY</span><span>MULTIPLAYER CONCEPT</span></div>
-              <div className="game-feature-actions-v04"><Link className="button button-dark" href="/games/glitch-purple/">了解 Glitch Purple <span>↗</span></Link><Link className="text-link" href="/games/glitch-purple/world/">世界觀與背景 <span>→</span></Link></div>
-              <p className="project-disclaimer-v04"><i/> 原創企劃構建中 · 內容將隨設計整理逐步公開</p>
+              <p>一款多人魔法學院開放世界動作 RPG：以許願契約取得異能，用普攻模式與武器戰鬥，在上課、考試、閱讀與探索中，把貴族魔法學院變成自己的第二個生活圈。</p>
+              <div className="project-meta project-meta-v04"><span>OPEN-WORLD EXPLORATION</span><span>FANTASY ACADEMY</span><span>IN DEVELOPMENT</span></div>
+              <div className="game-feature-actions-v04"><Link className="button button-dark" href="/games/glitch-purple/">了解 Glitch Purple <span>↗</span></Link><Link className="text-link" href="/games/glitch-purple/features/">遊戲特色 <span>→</span></Link></div>
+              <p className="project-disclaimer-v04"><i/> 原創企劃開發中 · 異能與 Boss 內容仍在製作</p>
             </div>
           </article>
         </div>
