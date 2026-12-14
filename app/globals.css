@@ -437,6 +437,14 @@
 .world-foundation-grid-v04 h3{font:500 23px var(--display);margin:0;color:#39334f}
 .world-foundation-grid-v04 article>div{width:38px;height:1px;background:linear-gradient(90deg,#9580ca,#b5d1ef);margin:18px 0}
 .world-foundation-grid-v04 article>p:last-child{font-size:11px;line-height:2;color:#817b91;margin:0}
+.world-principles-v04{background:#faf8ff;color:#302b46}
+.world-principles-v04 h2{font:500 clamp(30px,4vw,43px) var(--display);letter-spacing:-.06em;margin:0 0 34px;color:#2e2947}
+.world-principles-v04 h2 em{font:italic 400 1em var(--serif);color:#8f7bc9}
+.world-principles-grid-v04{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 40px}
+.world-principles-grid-v04 article{display:flex;gap:18px;padding:20px 22px;background:#fff;border:1px solid #e9e4f0;border-radius:3px}
+.world-principles-grid-v04 article>span{font:500 12px var(--display);color:#a08cd0;padding-top:2px}
+.world-principles-grid-v04 b{font-size:13px;color:#3d3752}
+.world-principles-grid-v04 p{font-size:11px;line-height:1.95;color:#817b91;margin:5px 0 0}
 .world-disclosure-v04{background:linear-gradient(112deg,#efebfc,#e8f1fc);padding:73px 0;color:#302b47}
 .world-disclosure-inner-v04{display:grid;grid-template-columns:80px 1fr;gap:30px;align-items:start}
 .world-disclosure-star-v04{font-size:42px;color:#9a86ce;line-height:1}
@@ -629,6 +637,7 @@
  .world-page-hero-inner-v04 h1{font-size:clamp(48px,12vw,68px)}
  .world-page-hero-orbit-v04{right:-55%;top:21%;width:390px;height:180px}
  .world-page-intro-grid-v04{grid-template-columns:1fr;gap:24px}
+ .world-principles-grid-v04{grid-template-columns:1fr;gap:12px}
  .world-foundation-grid-v04{grid-template-columns:1fr}
  .world-foundation-grid-v04 article,.world-foundation-grid-v04 article+article{min-height:0;padding:22px 0;border-right:0;border-bottom:1px solid #e9e4f0}
  .world-foundation-grid-v04 article:last-child{border-bottom:0}
