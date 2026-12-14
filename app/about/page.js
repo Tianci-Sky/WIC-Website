@@ -13,13 +13,19 @@ const principles = [
   { number: '03', title: '持續實踐', text: '把想法拆解成可討論、可設計、可逐步完成的工作。' },
 ];
 
+const members = [
+  { initials: 'KL', department: '藝術部 · ART DEPARTMENT', name: 'Kelly', role: '藝術部成員',
+    text: '負責角色視覺構建、配色方案、線稿繪製及插畫排版，讓每個創作都擁有清晰而獨特的視覺語言。',
+    tags: ['Character Visual', 'Color Script', 'Line Art', 'Illustration'] },
+];
+
 export default function AboutPage() {
   return (
     <div className="about-page-v04">
       <PageIntro
         eyebrow="ABOUT WISH CONTRACT"
         title={<>關於我們<em>。</em></>}
-        lead="兩位創作者，一份共同的想像。從不同專長出發，一起把想法變成作品與世界。"
+        lead="從兩位創作者到一個團隊，共同的想像持續生長。不同專長的人聚在一起，把想法變成作品與世界。"
       />
 
       <section className="about-manifesto section-pad">
@@ -56,30 +62,45 @@ export default function AboutPage() {
 
       <section className="team-section section-pad">
         <div className="container">
-          <SectionHeading eyebrow="THE PEOPLE BEHIND THE IDEAS" title="核心成員" note="兩種專長，彼此補足；重要決定與整體方向由團隊共同推進。" />
+          <SectionHeading eyebrow="THE PEOPLE BEHIND THE IDEAS" title="核心成員" note="兩位聯合創始人分別領導技術部與藝術部；重要決定與整體方向由兩人共同推進。" />
           <div className="team-grid team-grid-v04">
             <article className="team-card team-lilac">
-              <div className="team-card-topline"><span>CORE MEMBER · A</span><span className="team-card-spark">✧</span></div>
+              <div className="team-card-topline"><span>CO-FOUNDER · 藝術部長</span><span className="team-card-spark">✧</span></div>
               <div className="team-monogram">SF<span>✦</span></div>
-              <p className="eyebrow">ART & WORLD DESIGN</p>
+              <p className="eyebrow">ART DEPARTMENT · HEAD</p>
               <h3>Season Frost</h3>
-              <p className="team-role">美術與世界觀設計</p>
-              <p>負責美術設計、視覺畫面、3D 建模、角色設計及世界觀構建，讓作品擁有鮮明而一致的視覺語言。</p>
+              <p className="team-role">聯合創始人 · 藝術部長</p>
+              <p>負責美術設計、視覺畫面、3D 建模、角色設計及世界觀構建，帶領藝術部讓作品擁有鮮明而一致的視覺語言。</p>
               <div className="skill-tags"><span>Visual Design</span><span>3D Modeling</span><span>Worldbuilding</span></div>
               <div className="team-card-index">01</div>
             </article>
             <article className="team-card team-blue">
-              <div className="team-card-topline"><span>CORE MEMBER · B</span><span className="team-card-spark">✧</span></div>
+              <div className="team-card-topline"><span>CO-FOUNDER · 技術部長</span><span className="team-card-spark">✧</span></div>
               <div className="team-monogram">ST<span>✦</span></div>
-              <p className="eyebrow">TECHNOLOGY & DEVELOPMENT</p>
+              <p className="eyebrow">TECHNOLOGY DEPARTMENT · HEAD</p>
               <h3>Sky Tianci</h3>
-              <p className="team-role">技術與程式開發</p>
-              <p>負責程式編寫、UI 設計、互動系統及官方網站，把創作構想整理成可運作、可使用的數位體驗。</p>
+              <p className="team-role">聯合創始人 · 技術部長</p>
+              <p>負責程式編寫、UI 設計、互動系統及官方網站，帶領技術部把創作構想整理成可運作、可使用的數位體驗。</p>
               <div className="skill-tags"><span>Programming</span><span>UI Design</span><span>Web Development</span></div>
               <div className="team-card-index">02</div>
             </article>
           </div>
-          <div className="shared-work shared-work-v04"><span>✦</span><div><b>共同創作與協作</b><p>工作室規劃、遊戲設計、音樂創作、編排及整體方向，由兩位成員共同討論與推進。</p></div><small>SHARED CREATIVE DIRECTION</small></div>
+          <div className="team-others">
+            <p className="eyebrow">OTHER MEMBERS</p>
+            <h3>其他成員</h3>
+            <div className="team-others-grid">
+              {members.map((m) => (
+                <article className="team-member-card" key={m.name}>
+                  <div className="team-member-top"><span className="team-member-avatar">{m.initials}</span><span className="team-member-dept">{m.department}</span></div>
+                  <h4>{m.name}</h4>
+                  <p className="team-member-role">{m.role}</p>
+                  <p className="team-member-text">{m.text}</p>
+                  <div className="skill-tags">{m.tags.map((t) => <span key={t}>{t}</span>)}</div>
+                </article>
+              ))}
+            </div>
+          </div>
+          <div className="shared-work shared-work-v04"><span>✦</span><div><b>共同創作與協作</b><p>工作室規劃、遊戲設計、音樂創作、編排及整體方向，由兩位聯合創始人共同討論與推進，各部門分工協作。</p></div><small>SHARED CREATIVE DIRECTION</small></div>
         </div>
       </section>
 
