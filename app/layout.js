@@ -1,6 +1,6 @@
 import './globals.css';
-import './gp-v05.css';
-import './lm-v05.css';
+import './pages.css';
+import './gp.css';
 import SiteHeader from '../components/SiteHeader';
 import SiteFooter from '../components/SiteFooter';
 

@@ -21,7 +21,7 @@ const members = [
 
 export default function AboutPage() {
   return (
-    <div className="about-page-v04">
+    <div className="about-page">
       <PageIntro
         eyebrow="ABOUT WISH CONTRACT"
         title={<>關於我們<em>。</em></>}
@@ -30,12 +30,12 @@ export default function AboutPage() {
 
       <section className="about-manifesto section-pad">
         <div className="container manifesto-grid">
-          <div className="manifesto-mark-v04">
-            <img className="manifesto-logo-v04" src="/logos/wish-contract-secondary-black.png" alt="Wish Contract 黑色輔助標誌" width="900" height="420" />
+          <div className="manifesto-mark">
+            <img className="manifesto-logo" src="/logos/wish-contract-secondary-black.png" alt="Wish Contract 黑色輔助標誌" width="900" height="420" />
             <span>WIC · INDEPENDENT CREATIVE STUDIO</span>
             <i aria-hidden="true">✦</i>
           </div>
-          <div className="manifesto-copy-v04">
+          <div className="manifesto-copy">
             <p className="eyebrow">OUR PHILOSOPHY</p>
             <h2>每個世界，<br /><em>都始於一個願望。</em></h2>
             <p className="body-copy">Wish Contract（WIC）是一個由兩位核心成員組成的獨立創作團隊。我們希望結合美術設計與技術開發，創造具有完整視覺、互動與敘事感的作品。</p>
@@ -63,7 +63,7 @@ export default function AboutPage() {
       <section className="team-section section-pad">
         <div className="container">
           <SectionHeading eyebrow="THE PEOPLE BEHIND THE IDEAS" title="核心成員" note="兩位聯合創始人分別領導技術部與藝術部；重要決定與整體方向由兩人共同推進。" />
-          <div className="team-grid team-grid-v04">
+          <div className="team-grid">
             <article className="team-card team-lilac">
               <div className="team-card-topline"><span>CO-FOUNDER · 藝術部長</span><span className="team-card-spark">✧</span></div>
               <div className="team-monogram">SF<span>✦</span></div>
@@ -85,7 +85,7 @@ export default function AboutPage() {
               <div className="team-card-index">02</div>
             </article>
           </div>
-          <div className="shared-work shared-work-v04"><span>✦</span><div><b>共同創作與協作</b><p>工作室規劃、遊戲設計、音樂創作、編排及整體方向，由兩位聯合創始人共同討論與推進，各部門分工協作。</p></div><small>SHARED CREATIVE DIRECTION</small></div>
+          <div className="shared-work"><span>✦</span><div><b>共同創作與協作</b><p>工作室規劃、遊戲設計、音樂創作、編排及整體方向，由兩位聯合創始人共同討論與推進，各部門分工協作。</p></div><small>SHARED CREATIVE DIRECTION</small></div>
           <div className="team-others">
             <p className="eyebrow">ART DEPARTMENT MEMBERS</p>
             <h3>藝術部成員</h3>
@@ -105,13 +105,13 @@ export default function AboutPage() {
       </section>
 
       <section className="about-values section-pad">
-        <div className="container values-grid values-grid-v04">
+        <div className="container values-grid">
           <div><p className="eyebrow">WHAT MATTERS TO US</p><h2>保持好奇，<br /><em>持續創造。</em></h2><p className="body-copy">我們希望建立的，不只是一個展示作品的地方，也是一個能讓不同創作形式持續生長的空間。</p><Link className="text-link" href="/creative/">探索創作領域 <span>→</span></Link></div>
-          <div className="values-list">{principles.map((item) => <div className="value-item-v04" key={item.number}><span>{item.number}</span><div><b>{item.title}</b><p>{item.text}</p></div></div>)}</div>
+          <div className="values-list">{principles.map((item) => <div className="value-item" key={item.number}><span>{item.number}</span><div><b>{item.title}</b><p>{item.text}</p></div></div>)}</div>
         </div>
       </section>
 
-      <section className="about-collaboration-v04">
+      <section className="about-collaboration">
         <div className="container about-collaboration-inner">
           <div><p className="eyebrow">TWO MINDS · ONE CREATIVE VISION</p><h2>不同專長，<br /><em>共同完成想像。</em></h2></div>
           <div className="collaboration-orbit" aria-label="Season Frost 與 Sky Tianci 共同協作"><span>SEASON FROST</span><b>✦</b><span>SKY TIANCI</span><i>WIC</i></div>
