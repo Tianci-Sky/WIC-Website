@@ -101,6 +101,11 @@
 <priority>0.5</priority>
 </url>
 <url>
+<loc>https://wishcontract.dpdns.org/news/glitch-purple-world-direction/</loc>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
 <loc>https://wishcontract.dpdns.org/news/team-departments/</loc>
 <changefreq>yearly</changefreq>
 <priority>0.5</priority>
