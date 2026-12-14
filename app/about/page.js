@@ -86,8 +86,8 @@ export default function AboutPage() {
             </article>
           </div>
           <div className="team-others">
-            <p className="eyebrow">OTHER MEMBERS</p>
-            <h3>其他成員</h3>
+            <p className="eyebrow">ART DEPARTMENT MEMBERS</p>
+            <h3>藝術部成員</h3>
             <div className="team-others-grid">
               {members.map((m) => (
                 <article className="team-member-card" key={m.name}>
