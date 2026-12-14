@@ -85,6 +85,7 @@ export default function AboutPage() {
               <div className="team-card-index">02</div>
             </article>
           </div>
+          <div className="shared-work shared-work-v04"><span>✦</span><div><b>共同創作與協作</b><p>工作室規劃、遊戲設計、音樂創作、編排及整體方向，由兩位聯合創始人共同討論與推進，各部門分工協作。</p></div><small>SHARED CREATIVE DIRECTION</small></div>
           <div className="team-others">
             <p className="eyebrow">ART DEPARTMENT MEMBERS</p>
             <h3>藝術部成員</h3>
@@ -100,7 +101,6 @@ export default function AboutPage() {
               ))}
             </div>
           </div>
-          <div className="shared-work shared-work-v04"><span>✦</span><div><b>共同創作與協作</b><p>工作室規劃、遊戲設計、音樂創作、編排及整體方向，由兩位聯合創始人共同討論與推進，各部門分工協作。</p></div><small>SHARED CREATIVE DIRECTION</small></div>
         </div>
       </section>
 
