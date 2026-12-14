@@ -96,6 +96,28 @@ export const newsItems = [
     },
   },
   {
+    slug: 'team-departments',
+    date: '2026.12.14',
+    category: 'STUDIO NOTE',
+    title: '團隊改革：技術部與藝術部正式分工',
+    summary: 'Wish Contract 正式分為技術部與藝術部，由兩位聯合創始人分別擔任部長。',
+    paragraphs: [
+      'Wish Contract 的團隊組織正式分為兩個部門：Season Frost 擔任聯合創始人兼藝術部長，負責美術設計、視覺畫面、3D 建模、角色設計及世界觀構建；Sky Tianci 擔任聯合創始人兼技術部長，負責程式編寫、UI 設計、互動系統及官方網站。',
+      '工作室規劃、遊戲設計、音樂創作、編排及整體方向，仍由兩位聯合創始人共同討論與推進，各部門分工協作。',
+    ],
+  },
+  {
+    slug: 'new-member-kelly',
+    date: '2026.12.14',
+    category: 'STUDIO NOTE',
+    title: '新成員加入：Kelly 加入藝術部',
+    summary: 'Wish Contract 歡迎新成員 Kelly 加入藝術部。',
+    paragraphs: [
+      '藝術部新成員 Kelly 加入創作團隊，負責角色視覺構建、配色方案、線稿繪製及插畫排版。',
+      'Kelly 的加入，讓每個創作都擁有清晰而獨特的視覺語言。',
+    ],
+  },
+  {
     slug: 'editorial-redesign-v1',
     date: '2026.12.15',
     category: 'WEBSITE UPDATE',
