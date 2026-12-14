@@ -95,4 +95,16 @@ export const newsItems = [
       caption: 'ROMAN SPACE TELESCOPE · ADOPT A PIXEL · ID 01501058',
     },
   },
+  {
+    slug: 'editorial-redesign-v1',
+    date: '2026.12.15',
+    category: 'WEBSITE UPDATE',
+    title: '網站全面改版：Celestial Editorial 視覺升級',
+    summary: '網站以全新的編輯式視覺重新設計，排版全面重組，並將品牌小星芒統一為紫色。',
+    paragraphs: [
+      '網站完成全面改版，以「Celestial Editorial」為方向重新設計視覺語言與版型結構：放大標題與留白節奏、重新排列首頁主視覺與各內頁網格，並統一新聞、關於我們、創作領域、聯絡我們與《Glitch Purple》系列頁面的版式。所有既有內容、頁面與資料均完整保留。',
+      '品牌色彩也做了整合：品牌主標誌中原本偏黃的小星芒，已改為與網站圓角圖標一致的紫羅蘭漸層，讓整站的紫藍語言更一致。',
+      '這次更新同時整理了樣式載入與版面細節：改為載入新版全域與各頁樣式、修正《Glitch Purple》子頁返回連結與標題黏在一起、調整首頁標題在桌面與手機的換行，確保各尺寸下都能完整閱讀。更新已完成建置並部署上線。',
+    ],
+  },
 ];
